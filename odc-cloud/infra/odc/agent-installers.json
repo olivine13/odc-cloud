@@ -1,0 +1,8 @@
+{
+  "claude": "npm install -g @anthropic-ai/claude-code",
+  "codebuddy": "echo 'TODO: 请在 agent-installers.json 中填写 codebuddy 安装命令'",
+  "codex": "npm install -g @openai/codex",
+  "cursor": "curl -fsSL https://cursor.com/install | bash",
+  "gemini": "npm install -g @google/gemini-cli",
+  "kimi": "npm install -g @moonshot-ai/kimi-cli"
+}

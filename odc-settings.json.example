@@ -1,0 +1,47 @@
+{
+  "version": 2,
+  "server": {
+    "port": 7200,
+    "logLevel": "info"
+  },
+  "acpx": {
+    "command": "acpx"
+  },
+  "workspaces": {
+    "defaultDir": "~/odc-workspaces/"
+  },
+  "feishu": {
+    "appId": "",
+    "appSecret": "",
+    "ownerId": ""
+  },
+  "wecom": {
+    "botId": "",
+    "secret": "",
+    "ownerId": "",
+    "ownerName": ""
+  },
+  "marketplace": {
+    "source": "/workspace/projects/marketplace"
+  },
+  "odcInstanceId": "odc-1409ec70d0499f4eb6af257547961a18",
+  "odcDisplayName": "",
+  "omniflow": {
+    "baseUrl": "",
+    "odcBaseUrl": "",
+    "tunnelEndpoint": "",
+    "bearerToken": ""
+  },
+  "voice": {
+    "azureSpeech": {
+      "key": "",
+      "region": "",
+      "voice": "zh-CN-XiaoxiaoNeural",
+      "lang": "zh-CN"
+    }
+  },
+  "sandbox": {
+    "enabled": false,
+    "paths": []
+  }
+}

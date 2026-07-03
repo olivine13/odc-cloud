@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+
+# Build outputs (per workspace)
+backend/dist/
+frontend/dist/
+
+# Environment
+.env
+.env.local
+.env.development
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Database (runtime generated)
+data/
+*.db
+
+# Temporary files
+tmp/
+temp/
